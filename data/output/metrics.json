@@ -1,0 +1,29 @@
+{
+  "raw": {
+    "body jitter (mean |2nd diff|, cm)": 6.027944726749822,
+    "pelvis height jitter (mean |2nd diff|, cm)": 0.011312118177162154,
+    "wrist jumps > 25 cm/frame (count)": 153,
+    "bone length variation (mean CV, %)": 13.174479317148535,
+    "lowest foot |height| (mean, cm)": 76.52702350183456,
+    "lowest foot below ground (max, cm)": 91.33461713790894,
+    "wrist range vs raw path (std, cm)": 20.369529310795222
+  },
+  "provided": {
+    "body jitter (mean |2nd diff|, cm)": 6.231898244290286,
+    "pelvis height jitter (mean |2nd diff|, cm)": 1.072125835664818,
+    "wrist jumps > 25 cm/frame (count)": 153,
+    "bone length variation (mean CV, %)": 13.174479317148535,
+    "lowest foot |height| (mean, cm)": 0.0,
+    "lowest foot below ground (max, cm)": 0,
+    "wrist range vs raw path (std, cm)": 20.369529310795222
+  },
+  "enhanced": {
+    "body jitter (mean |2nd diff|, cm)": 1.1362179144068218,
+    "pelvis height jitter (mean |2nd diff|, cm)": 0.12289106854155542,
+    "wrist jumps > 25 cm/frame (count)": 10,
+    "bone length variation (mean CV, %)": 2.3146476932054118e-14,
+    "lowest foot |height| (mean, cm)": 0.3254326159265424,
+    "lowest foot below ground (max, cm)": 1.5582575399010756,
+    "wrist range vs raw path (std, cm)": 18.721961490793344
+  }
+}
